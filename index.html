@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fffdf9" />
+    <meta name="description" content="Nithya Sree S is a full stack developer and Information Technology student in Chennai. Explore her projects, internship experience and skills." />
+    <meta property="og:title" content="Nithya Sree S | Full Stack Developer" />
+    <meta property="og:description" content="Full stack development, project work and internship experience from Nithya Sree S." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="%VITE_SITE_URL%/nithya-sree-social.jpg" />
+    <meta property="og:image:alt" content="Portrait of Nithya Sree S" />
+    <title>Nithya Sree S · Full Stack Developer</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'dark' ? 'dark' : 'light';
+        document.querySelector('meta[name="theme-color"]').content = document.documentElement.dataset.theme === 'light' ? '#fffdf9' : '#241913';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
